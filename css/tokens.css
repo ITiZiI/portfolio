@@ -1,0 +1,60 @@
+/* Дизайн-токены. Всё остальное опирается на них — менять вид можно здесь. */
+:root {
+  /* палитра */
+  --c-bg: #0f1720;
+  --c-surface: #16202b;
+  --c-surface-2: #1d2a37;
+  --c-line: #2a3a4a;
+  --c-text: #eef3f8;
+  --c-text-dim: #a9b8c6;
+  --c-brand: #2f81f7;
+  --c-brand-dark: #1f6fe0;
+  --c-accent: #ffb020;
+  --c-ok: #2fbf71;
+  --c-bad: #e5484d;
+
+  /* типографика */
+  --ff-sans: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --fs-900: clamp(2rem, 1.35rem + 2.6vw, 3.1rem);
+  --fs-700: clamp(1.4rem, 1.15rem + 1vw, 2rem);
+  --fs-500: clamp(1.1rem, 1.02rem + .35vw, 1.3rem);
+  --fs-400: 1rem;
+  --fs-300: .875rem;
+  --lh-tight: 1.12;
+  --lh-body: 1.6;
+  --fw-bold: 700;
+  --fw-black: 800;
+
+  /* отступы и радиусы */
+  --sp-1: .25rem;
+  --sp-2: .5rem;
+  --sp-3: .75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: clamp(3.5rem, 2.4rem + 4vw, 6rem);
+  --r-1: 6px;
+  --r-2: 10px;
+  --r-3: 16px;
+  --r-pill: 999px;
+
+  /* сетка */
+  --w-max: 1140px;
+  --gutter: clamp(1rem, .6rem + 2vw, 2rem);
+
+  /* прочее */
+  --z-nav: 40;
+  --z-panel: 50;
+  --z-toast: 60;
+  --shadow-1: 0 1px 2px rgba(0,0,0,.4);
+  --shadow-2: 0 14px 34px rgba(0,0,0,.38);
+  --tap: 44px;
+  --motion: 180ms ease-out;
+  --focus: 0 0 0 3px rgba(47,129,247,.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion: 1ms; }
+  * { animation: none !important; scroll-behavior: auto !important; }
+}
