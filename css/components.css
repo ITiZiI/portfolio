@@ -153,3 +153,4 @@
 @media (min-width: 760px) { .ftr__grid { grid-template-columns: 2fr 1fr 1fr; } }
 .ftr a { color: var(--c-text-dim); }
 .ftr__legal { margin-block-start: var(--sp-5); padding-block-start: var(--sp-4); border-block-start: 1px solid var(--c-line); }
+.ftr__legal .demo-note { margin-block-start: var(--sp-2); max-width: 62ch; }
